@@ -1,12 +1,12 @@
-# ClassicForever Android
+# Realmdeck
 
-An app for running World of Warcraft on Android ARM64 devices, with graphics support for Mali/PanVK and Adreno/Turnip.
+An Android launcher for World of Warcraft with official Battle.net play and the Classic Forever and Forever Plus private servers, plus graphics support for Mali/PanVK and Adreno/Turnip.
 
 This is the public **documentation and releases** repository. Selected APK builds are published here.
 
 ## Downloads
 
-The first public version is **[0.0.1](https://github.com/apazosg/ClassicForever-android/releases/tag/v0.0.1)**. Download its APK from [Releases](https://github.com/apazosg/ClassicForever-android/releases).
+The first public version is **[0.0.1](https://github.com/apazosg/Realmdeck-Android/releases/tag/v0.0.1)**. Download published APKs from [Releases](https://github.com/apazosg/Realmdeck-Android/releases). The latest published APK is still `ClassicForever-Android-0.0.3.apk`; it predates the current Realmdeck branding and multi-server changes.
 
 Each release describes its changes, version-specific instructions, and known limitations. New releases are published when we decide a version is ready to share.
 
@@ -19,6 +19,7 @@ See the [version numbering and release notes format](docs/releases.md). Starting
 - **Game client updates** directly from the launcher.
 - **Mali/PanVK and Adreno/Turnip graphics support**, depending on device compatibility. No root required.
 - **Account and saved credential management**, with passwords encrypted using Android Keystore and controls to set, update, or delete them.
+- **Server selection** for official Battle.net, Classic Forever, and Forever Plus, with separate saved credentials for each.
 - **Region selection and 720p or 1080p resolution**.
 - **Gamepads, on-screen controls, and the Android keyboard** during gameplay.
 - **Performance overlay and diagnostic tools** accessible from the in-game menu.
@@ -42,11 +43,11 @@ The availability of a feature does not guarantee compatibility with every device
 
 ### 1. Install the app
 
-Download the APK from [Releases](https://github.com/apazosg/ClassicForever-android/releases) and install it on Android. If prompted, allow app installations from the app you use to open the APK.
+Download a published APK from [Releases](https://github.com/apazosg/Realmdeck-Android/releases) and install it on Android. If prompted, allow app installations from the app you use to open the APK. The latest published APK predates the current Realmdeck branding and multi-server changes.
 
 If you already use an older build, install `0.0.1` manually over it without uninstalling it. From that version onward, you can check for future updates from within the app.
 
-Current builds may appear as **WoW Forever Mali**, with the package name `app.wowforever.mali`.
+The app is named **Realmdeck** and keeps the package name `app.wowforever.mali`.
 
 ### 2. Prepare the game files
 
@@ -57,7 +58,7 @@ Open the app and grant the requested **all files access** permission so it can m
 
 ### 3. Configure the app and play
 
-1. Set up or update your account from the main screen.
+1. Select official Battle.net, Classic Forever, or Forever Plus, then set up or update credentials for that server from the main screen. Credentials are separate and are not copied between servers.
 2. Adjust the resolution using the quick settings and review **Settings** if needed.
 3. Once the game files are ready, start the game from the launcher. The first launch sets up the runtime environment and may take a few minutes.
 
@@ -78,7 +79,7 @@ Open the app and grant the requested **all files access** permission so it can m
 
 ## Reporting issues
 
-Report bugs and errors through [GitHub Issues](https://github.com/apazosg/ClassicForever-android/issues). To help us investigate, please include:
+Report bugs and errors through [GitHub Issues](https://github.com/apazosg/Realmdeck-Android/issues). To help us investigate, please include:
 
 - The app version.
 - Your device model and Android version.

@@ -1,6 +1,6 @@
 # Versions and release notes
 
-ClassicForever Android's own version numbering starts at **0.0.1**, independently of the versions of the projects it is based on.
+Realmdeck's own version numbering starts at **0.0.1**, independently of the versions of the projects it is based on.
 
 ## Version numbering
 
@@ -12,7 +12,7 @@ Each release uses the following names, substituting the appropriate version:
 
 - App version: `0.0.1`.
 - Tag: `v0.0.1`.
-- Title: `ClassicForever Android 0.0.1`.
+- Title: `Realmdeck 0.0.1`.
 - File: `ClassicForever-Android-0.0.1.apk`.
 
 Releases are published as regular GitHub releases. A version starting with `0` does not need to be marked as a *prerelease*: experimental limitations are explained in its notes. The app's update notifications check the latest published release, excluding those marked as *prerelease*.
