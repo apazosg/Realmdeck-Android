@@ -6,7 +6,7 @@ This is the public **documentation and releases** repository. Selected APK build
 
 ## Downloads
 
-The first public version is **[0.0.1](https://github.com/apazosg/Realmdeck-Android/releases/tag/v0.0.1)**. Download published APKs from [Releases](https://github.com/apazosg/Realmdeck-Android/releases). The latest published APK is still `ClassicForever-Android-0.0.3.apk`; it predates the current Realmdeck branding and multi-server changes.
+The first public version is **[0.0.1](https://github.com/apazosg/Realmdeck-Android/releases/tag/v0.0.1)**. Download published APKs from [Releases](https://github.com/apazosg/Realmdeck-Android/releases). The latest version is **[Realmdeck 0.0.4](https://github.com/apazosg/Realmdeck-Android/releases/tag/v0.0.4)**, with the APK `Realmdeck-Android-0.0.4.apk`.
 
 Each release describes its changes, version-specific instructions, and known limitations. New releases are published when we decide a version is ready to share.
 
@@ -43,7 +43,7 @@ The availability of a feature does not guarantee compatibility with every device
 
 ### 1. Install the app
 
-Download a published APK from [Releases](https://github.com/apazosg/Realmdeck-Android/releases) and install it on Android. If prompted, allow app installations from the app you use to open the APK. The latest published APK predates the current Realmdeck branding and multi-server changes.
+Download a published APK from [Releases](https://github.com/apazosg/Realmdeck-Android/releases) and install it on Android. If prompted, allow app installations from the app you use to open the APK.
 
 If you already use an older build, install `0.0.1` manually over it without uninstalling it. From that version onward, you can check for future updates from within the app.
 
